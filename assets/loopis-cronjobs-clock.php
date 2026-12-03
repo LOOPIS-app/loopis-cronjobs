@@ -10,7 +10,7 @@ require_once $wp_root . '/wp-load.php';
 
 // Include the necessary files
 include_once $plugin_dir . '/loopis-cronjobs.php';
-include_once $plugins_dir . 'loopis-mailer/loopis-mailer.php';
+include_once $plugins_dir . '/loopis-mailer/loopis-mailer.php';
 loopis_cronjobs_include_files();
 loopis_get_mail();
 

@@ -36,6 +36,7 @@ function admin_action_book_locker(int $winner_id, int $post_id) {
 	$winner_name = get_user_by('ID', $winner_id)->display_name;
 	$locker_code = get_locker_code();
 	$author_id = get_post_field('post_author', $post_id);
+	$timestamp = current_time('Y-m-d H:i:s');
 	$timestamp_submitted = get_post_field('post_date', $post_id);
 	// Set post meta
 	wp_set_object_terms( $post_id, null, 'category' ); 
